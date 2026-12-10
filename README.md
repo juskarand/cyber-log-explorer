@@ -126,7 +126,7 @@ Results go to `output/`: `summary.md` (every table), `results.json`,
 ## Tests
 
 `tests/test_pipeline.py` has 44 tests, run by GitHub Actions on Linux and
-macOS for Python 3.9 to 3.13:
+macOS for Python 3.10 to 3.13 (3.9 is checked locally on macOS):
 
 * every injected incident is detected and ranked as expected;
 * counts match an independent plain-`csv` recount;
