@@ -1,0 +1,17 @@
+event_id,timestamp,host,user,event_type,source_ip,severity
+1,2026-10-01T06:00:00,host-A,alice,login_failed,10.0.0.1,low
+2,2026-10-01T06:10:00,host-A,,login_success,10.0.0.1,medium
+3,2026-10-01T06:20:00,,bob,file_access,10.0.0.2,low
+4,not-a-date,host-B,bob,file_access,10.0.0.2,low
+5,2026-10-01T06:40:00,host-B,bob,file_access,10.0.0.2,critical
+6,2026-10-01T06:50:00,host-B, Bob ,Login_Failed,10.0.0.3, HIGH 
+7,2026-10-01T07:00:00,host-C,carol,port_scan,10.0.0.4,high
+8,2026-10-01T07:10:00,host-C,carol,login_failed
+9,2026-10-01T07:20:00,host-C,carol,login_failed,999.1.1.1,low
+10,2026-10-01T07:30:00,host-D,dan,malware_alert,10.0.0.5,high
+10,2026-10-01T07:30:00,host-D,dan,malware_alert,10.0.0.5,high
+11,2026-10-01T07:40:00,host-D,dan,privilege_change,10.0.0.6,low
+11,2026-10-01T07:41:00,host-D,dan,privilege_change,10.0.0.6,low
+
+abc,2026-10-01T07:50:00,host-E,eve,login_success,10.0.0.7,low
+12,2026-10-01T12:00:00,host-E,eve,login_success,10.0.0.8,medium
